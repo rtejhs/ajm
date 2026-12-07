@@ -6669,5 +6669,365 @@
         }
       ]
     }
+  ],
+  "2026": [
+    {
+      "চট্টগ্রাম বোর্ড": [
+        {
+          "mcqs": [
+            {
+              "id": 1,
+              "question": "ওয়েবসাইট হোস্টিং করে কোথায় রাখা হয়?",
+              "imageUrl": "",
+              "options": [
+                "ক) সার্ভার",
+                "খ) র‍্যাম",
+                "গ) মেনু",
+                "ঘ) হোমপেইজ"
+              ],
+              "answer": "ক) সার্ভার",
+              "level": "easy",
+              "chapterId": "4"
+            },
+            {
+              "id": 2,
+              "question": "একটি ওয়েব পেইজের বিভিন্ন অংশকে আলাদা করতে কোন ট্যাগ ব্যবহার করা হয়?",
+              "imageUrl": "",
+              "options": [
+                "ক) <span>",
+                "খ) <dl>",
+                "গ) <meta>",
+                "ঘ) <div>"
+              ],
+              "answer": "ঘ) <div>",
+              "level": "easy",
+              "chapterId": "4"
+            },
+            {
+              "id": 3,
+              "question": "টেবিলের সেলগুলোতে অবস্থিত লেখা সেল থেকে 50 PX দূরত্বে রাখার জন্য ব্যবহৃত HTML কোড নিচের কোনটি?",
+              "imageUrl": "",
+              "options": [
+                "ক) <table border = \"1\" cellspacing = \"50\">",
+                "খ) <table border = \"1\" colspan = \"50\">",
+                "গ) <table border = \"1\" cellpadding = \"50\">",
+                "ঘ) <table border = 1 cellpadding = 50>"
+              ],
+              "answer": "গ) <table border = \"1\" cellpadding = \"50\">",
+              "level": "medium",
+              "chapterId": "4"
+            },
+            {
+              "id": 4,
+              "question": "নিচের কোনটি ওয়েব ব্রাউজার?",
+              "imageUrl": "",
+              "options": [
+                "ক) safari",
+                "খ) google",
+                "গ) bing",
+                "ঘ) yahoo"
+              ],
+              "answer": "ক) safari",
+              "level": "easy",
+              "chapterId": "4"
+            },
+            {
+              "id": 5,
+              "question": "উদ্দীপকটি পড়ে ৫ নং প্রশ্নের উত্তর দাও :\nint a;\nfor (a = 1; a <= 20; a = a + 3)\n{\nif (a == 10)\ncontinue;\nprintf(\"HSC-2026\");\n}\nউপরের প্রোগ্রামটির আউটপুটে HSC-2026 লেখাটি কতবার প্রিন্ট হবে?",
+              "imageUrl": "",
+              "options": [
+                "ক) 4",
+                "খ) 5",
+                "গ) 6",
+                "ঘ) 7"
+              ],
+              "answer": "গ) 6",
+              "level": "medium",
+              "chapterId": "5"
+            },
+            {
+              "id": 6,
+              "question": "উদ্দীপকটি পড়ে ৬ নং প্রশ্নের উত্তর দাও :\nint a;\nfor (a = 1; a <= 20; a = a + 3)\n{\nif (a == 10)\ncontinue;\nprintf(\"HSC-2026\");\n}\nউপরের প্রোগ্রামে HSC-2026 লেখাটি 4 বার (চারবার) প্রিন্ট করতে হলে প্রোগ্রামটির যা পরিবর্তন করতে হবে-\ni. a = 2, a = a + 4\nii. a = 3, a = a + 5\niii. a = 5, a = a + 4\nনিচের কোনটি সঠিক?",
+              "imageUrl": "",
+              "options": [
+                "ক) i ও ii",
+                "খ) ii ও iii",
+                "গ) i ও iii",
+                "ঘ) i, ii ও iii"
+              ],
+              "answer": "ঘ) i, ii ও iii",
+              "level": "hard",
+              "chapterId": "5"
+            },
+            {
+              "id": 7,
+              "question": "অনুবাদক প্রোগ্রাম কত প্রকার?",
+              "imageUrl": "",
+              "options": [
+                "ক) ৩",
+                "খ) ৪",
+                "গ) ৫",
+                "ঘ) ৬"
+              ],
+              "answer": "ক) ৩",
+              "level": "easy",
+              "chapterId": "5"
+            },
+            {
+              "id": 8,
+              "question": "নিচের কোনটি সঠিক চলক?",
+              "imageUrl": "",
+              "options": [
+                "ক) ab#2",
+                "খ) ab&c",
+                "গ) 2abc",
+                "ঘ) ab$3"
+              ],
+              "answer": "ঘ) ab$3",
+              "level": "easy",
+              "chapterId": "5"
+            },
+            {
+              "id": 9,
+              "question": "নিচের কোনটি এসকিউএল ডেটা ডেফিনেশন ল্যাঙ্গুয়েজ-",
+              "imageUrl": "",
+              "options": [
+                "ক) DELETE",
+                "খ) INSERT",
+                "গ) DROP",
+                "ঘ) UPDATE"
+              ],
+              "answer": "গ) DROP",
+              "level": "medium",
+              "chapterId": "6"
+            },
+            {
+              "id": 10,
+              "question": "নিচের কোনটিকে প্রাইমারি কি হিসেবে ব্যবহার করা উত্তম?",
+              "imageUrl": "",
+              "options": [
+                "ক) রোল নম্বর",
+                "খ) নাম",
+                "গ) জন্মনিবন্ধন নম্বর",
+                "ঘ) শাখা"
+              ],
+              "answer": "গ) জন্মনিবন্ধন নম্বর",
+              "level": "easy",
+              "chapterId": "6"
+            },
+            {
+              "id": 11,
+              "question": "Table Name : Student\nID: 101 | Subject: Bangla | Result: 83\nID: 102 | Subject: Bangla | Result: 78\nউপরের টেবিলটির ১০২ আইডিধারী শিক্ষার্থীর বাংলায় প্রাপ্ত নম্বর ৭৮ এর পরিবর্তে ৮০ হলে প্রয়োজনীয় SQL কমান্ড কোনটি?",
+              "imageUrl": "",
+              "options": [
+                "ক) UPDATE student ID 102, Result = 80;",
+                "খ) UPDATE student SET Result = 80 WHERE ID = 102;",
+                "গ) UPDATE student SET Result = 80, ID = 102;",
+                "ঘ) UPDATE student Result = 80 WHERE ID = 102;"
+              ],
+              "answer": "খ) UPDATE student SET Result = 80 WHERE ID = 102;",
+              "level": "medium",
+              "chapterId": "6"
+            },
+            {
+              "id": 12,
+              "question": "SQLite সফটওয়্যারটি কোন ল্যাঙ্গুয়েজ দিয়ে তৈরি?",
+              "imageUrl": "",
+              "options": [
+                "ক) পাইথন",
+                "খ) ওরাকল",
+                "গ) সি",
+                "ঘ) জাভা"
+              ],
+              "answer": "গ) সি",
+              "level": "medium",
+              "chapterId": "6"
+            },
+            {
+              "id": 13,
+              "question": "নিচের কোনটি ফ্রিল্যান্সিং এর জনপ্রিয় ওয়েবসাইট?",
+              "imageUrl": "",
+              "options": [
+                "ক) teladoc.com",
+                "খ) upwork.com",
+                "গ) webex.com",
+                "ঘ) mdlive.com"
+              ],
+              "answer": "খ) upwork.com",
+              "level": "easy",
+              "chapterId": "1"
+            },
+            {
+              "id": 14,
+              "question": "কম্পিউটার ব্যবহার করে বিভিন্ন রোগের টিকা উদ্ভাবন নিয়ে গবেষণা কোন প্রযুক্তিটির সাথে সংশ্লিষ্ট?",
+              "imageUrl": "",
+              "options": [
+                "ক) ন্যানোটেকনোলজি",
+                "খ) বায়োমেট্রিক্স",
+                "গ) কৃত্রিম বুদ্ধিমত্তা",
+                "ঘ) বায়োইনফরমেটিক্স"
+              ],
+              "answer": "ঘ) বায়োইনফরমেটিক্স",
+              "level": "easy",
+              "chapterId": "1"
+            },
+            {
+              "id": 15,
+              "question": "কৃত্রিম বুদ্ধিমত্তার ক্ষেত্রসমূহ হচ্ছে-\ni. মেশিন লার্নিং\nii. ওয়ার্ড প্রসেসিং\niii. ন্যাচারাল ল্যাঙ্গুয়েজ প্রসেসিং\nনিচের কোনটি সঠিক?",
+              "imageUrl": "",
+              "options": [
+                "ক) i ও ii",
+                "খ) i ও iii",
+                "গ) ii ও iii",
+                "ঘ) i, ii ও iii"
+              ],
+              "answer": "খ) i ও iii",
+              "level": "medium",
+              "chapterId": "1"
+            },
+            {
+              "id": 16,
+              "question": "উদ্দীপকটি পড়ে ১৬ নং প্রশ্নের উত্তর দাও :\nরিয়াদ তার অফিসের ১০টি কম্পিউটার নিয়ে প্যাঁচানো তার ব্যবহার করে একটি নেটওয়ার্ক তৈরি করল।\nউদ্দীপকের নেটওয়ার্কটি কোন ধরনের নেটওয়ার্ক এর সাথে সামঞ্জস্যপূর্ণ?",
+              "imageUrl": "",
+              "options": [
+                "ক) LAN",
+                "খ) PAN",
+                "গ) MAN",
+                "ঘ) WAN"
+              ],
+              "answer": "ক) LAN",
+              "level": "easy",
+              "chapterId": "2"
+            },
+            {
+              "id": 17,
+              "question": "উদ্দীপকটি পড়ে  ১৭ নং প্রশ্নের উত্তর দাও :\nরিয়াদ তার অফিসের ১০টি কম্পিউটার নিয়ে প্যাঁচানো তার ব্যবহার করে একটি নেটওয়ার্ক তৈরি করল।\nউদ্দীপকের প্যাঁচানো তারের পরিবর্তে ফাইবার অপটিক ক্যাবল ব্যবহার করলে-\ni. বৈদ্যুতিক সিগন্যালের পরিবর্তে আলোক সিগন্যালে ডেটা ট্রান্সফার হবে\nii. ২০০ মিটার পরপর রিপিটারের প্রয়োজন হবে\niii. ডেটা ট্রান্সমিশন লস অনেক কম হবে\nনিচের কোনটি সঠিক?",
+              "imageUrl": "",
+              "options": [
+                "ক) i ও ii",
+                "খ) i ও iii",
+                "গ) ii ও iii",
+                "ঘ) i, ii ও iii"
+              ],
+              "answer": "খ) i ও iii",
+              "level": "medium",
+              "chapterId": "2"
+            },
+            {
+              "id": 18,
+              "question": "নিচের কোনটি সিমপ্লেক্স, হাফ-ডুপ্লেক্স ও ফুলডুপ্লেক্স মোডের নির্দেশক?",
+              "imageUrl": "",
+              "options": [
+                "ক) জিওকাস্ট",
+                "খ) ব্রডকাস্ট",
+                "গ) মাল্টিকাস্ট",
+                "ঘ) ইউনিকাস্ট"
+              ],
+              "answer": "ঘ) ইউনিকাস্ট",
+              "level": "medium",
+              "chapterId": "2"
+            },
+            {
+              "id": 19,
+              "question": "ব্লুটুথের মাধ্যমে সৃষ্ট নেটওয়ার্কের অপর নাম কী?",
+              "imageUrl": "",
+              "options": [
+                "ক) থিননেট",
+                "খ) থিকনেট",
+                "গ) আরপানেট",
+                "ঘ) পিকোনেট"
+              ],
+              "answer": "ঘ) পিকোনেট",
+              "level": "easy",
+              "chapterId": "2"
+            },
+            {
+              "id": 20,
+              "question": "উদ্দীপকটি পড়ে ২০ নং প্রশ্নের উত্তর দাও :\nআইসিটি শিক্ষক সাগরকে তার রোল নং জিজ্ঞাসা করলেন। সাগর বাইনারি সংখ্যা পদ্ধতিতে রোল নং 1110 বলল।\nউদ্দীপকে উল্লিখিত সংখ্যাটির অক্টাল মান কত?",
+              "imageUrl": "",
+              "options": [
+                "ক) 10",
+                "খ) 14",
+                "গ) 16",
+                "ঘ) 17"
+              ],
+              "answer": "গ) 16",
+              "level": "easy",
+              "chapterId": "3.1"
+            },
+            {
+              "id": 21,
+              "question": "উদ্দীপকটি পড়ে ২১ নং প্রশ্নের উত্তর দাও :\nআইসিটি শিক্ষক সাগরকে তার রোল নং জিজ্ঞাসা করলেন। সাগর বাইনারি সংখ্যা পদ্ধতিতে রোল নং 1110 বলল।\nউদ্দীপকে উল্লিখিত সংখ্যাটির সাথে (1011)₂ যোগ করলে যোগফলের হেক্সাডেসিমাল মান কত হবে?",
+              "imageUrl": "",
+              "options": [
+                "ক) 19",
+                "খ) 25",
+                "গ) 31",
+                "ঘ) 40"
+              ],
+              "answer": "ক) 19",
+              "level": "medium",
+              "chapterId": "3.1"
+            },
+            {
+              "id": 22,
+              "question": "যেসব সভ্যতায় দশভিত্তিক সংখ্যা পদ্ধতি ব্যবহৃত হতো তা হলো-\ni. ভারতীয়\nii. মায়ান\niii. মিশরীয়\nনিচের কোনটি সঠিক?",
+              "imageUrl": "",
+              "options": [
+                "ক) i ও ii",
+                "খ) i ও iii",
+                "গ) ii ও iii",
+                "ঘ) i, ii ও iii"
+              ],
+              "answer": "খ) i ও iii",
+              "level": "medium",
+              "chapterId": "3.1"
+            },
+            {
+              "id": 23,
+              "question": "একটি ৪ বিট কাউন্টার সর্বোচ্চ কত পর্যন্ত গণনার সিকোয়েন্স অনুসরণ করতে পারে?",
+              "imageUrl": "",
+              "options": [
+                "ক) ৮",
+                "খ) ৬৩",
+                "গ) ২৫৫",
+                "ঘ) ২৫৬"
+              ],
+              "answer": "গ) ২৫৫",
+              "level": "medium",
+              "chapterId": "3.2"
+            },
+            {
+              "id": 24,
+              "question": "নিচের উদ্দীপকের আলোকে ২৪ নং প্রশ্নের উত্তর দাও :\nউপরের চিত্রে আউটপুট কী হবে?",
+              "imageUrl": "https://github.com/shibbir001/myImageofproject/blob/main/board_question/2026/Chitta26Chapter32.JPG?raw=true",
+              "options": [
+                "ক) A̅B̅",
+                "খ) A̅B",
+                "গ) AB̅",
+                "ঘ) AB"
+              ],
+              "answer": "ক) A̅B̅",
+              "level": "medium",
+              "chapterId": "3.2"
+            },
+            {
+              "id": 25,
+              "question": "নিচের উদ্দীপকের আলোকে ২৫ নং প্রশ্নের উত্তর দাও :\nউদ্দীপকের P এর স্থলে কোন গেইট বসালে আউটপুট Z = 1 হবে?",
+              "imageUrl": "https://github.com/shibbir001/myImageofproject/blob/main/board_question/2026/Chitta26Chapter32.JPG?raw=true",
+              "options": [
+                "ক) AND",
+                "খ) NOR",
+                "গ) NAND",
+                "ঘ) OR"
+              ],
+              "answer": "খ) NOR",
+              "level": "hard",
+              "chapterId": "3.2"
+            }
+          ]
+        }
+      ]
+    }
   ]
 }
