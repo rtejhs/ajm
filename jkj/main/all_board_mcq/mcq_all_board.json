@@ -6672,6 +6672,364 @@
   ],
   "2026": [
     {
+      "সকল বোর্ড": [
+        {
+          "mcqs": [
+            {
+              "id": 1,
+              "question": "মেশিন লার্নিং ব্যবহার করে তৈরিকৃত NLP সফটওয়্যার কোনটি?",
+              "imageUrl": "",
+              "options": [
+                "ক) Microsoft Azure",
+                "খ) Microsoft Copilot",
+                "গ) Microsoft Bard",
+                "ঘ) Microsoft Hub"
+              ],
+              "answer": "খ) Microsoft Copilot",
+              "level": "easy",
+              "chapterId": "1"
+            },
+            {
+              "id": 2,
+              "question": "নিচের কোনটি html ডকুমেন্ট টাইপ ডিক্লারেশনে ব্যবহৃত হয়?",
+              "imageUrl": "",
+              "options": [
+                "ক) <DOCTYPE html>",
+                "খ) <DOCTYPE html!>",
+                "গ) <!DOCTYPE html>",
+                "ঘ) <DOCTYPE html>"
+              ],
+              "answer": "গ) <!DOCTYPE html>",
+              "level": "easy",
+              "chapterId": "4"
+            },
+            {
+              "id": 3,
+              "question": "শারীরবৃত্তীয় বায়োমেট্রিক পদ্ধতি-\ni. ফিঙ্গার প্রিন্ট\nii. কি-স্ট্রোক\niii. ডিএনএ পর্যবেক্ষণ\nনিচের কোনটি সঠিক?",
+              "imageUrl": "",
+              "options": [
+                "ক) i ও ii",
+                "খ) i ও iii",
+                "গ) ii ও iii",
+                "ঘ) i, ii ও iii"
+              ],
+              "answer": "খ) i ও iii",
+              "level": "medium",
+              "chapterId": "1"
+            },
+            {
+              "id": 4,
+              "question": "কম্পিউটার ও মাল্টিমিডিয়া প্রজেক্টরের মধ্যে ডেটা সঞ্চালন মোড কোনটি?",
+              "imageUrl": "",
+              "options": [
+                "ক) সিমপ্লেক্স",
+                "খ) হাফ-ডুপ্লেক্স",
+                "গ) অ্যানিকাস্ট",
+                "ঘ) ফুল-ডুপ্লেক্স"
+              ],
+              "answer": "ক) সিমপ্লেক্স",
+              "level": "easy",
+              "chapterId": "2"
+            },
+            {
+              "id": 5,
+              "question": "বিট সিনক্রোনাইজেশন হচ্ছে-\ni. বিট প্রেরণের সমন্বিত পদ্ধতি\nii. বিটের শুরু এবং শেষ বুঝানো\niii. ব্যান্ডউইথ বৃদ্ধি পাওয়া\nনিচের কোনটি সঠিক?",
+              "imageUrl": "",
+              "options": [
+                "ক) i ও ii",
+                "খ) i ও iii",
+                "গ) ii ও iii",
+                "ঘ) i, ii ও iii"
+              ],
+              "answer": "ক) i ও ii",
+              "level": "medium",
+              "chapterId": "2"
+            },
+            {
+              "id": 6,
+              "question": "কোন কমান্ডটি টেবিল থেকে সব ডেটা নেয়ার জন্য ব্যবহৃত হয়?",
+              "imageUrl": "",
+              "options": [
+                "ক) SELECT ALL",
+                "খ) SELECT ALL *",
+                "গ) SELECT*",
+                "ঘ) SELECT **"
+              ],
+              "answer": "গ) SELECT*",
+              "level": "easy",
+              "chapterId": "6"
+            },
+            {
+              "id": 7,
+              "question": "Student টেবিল থেকে Class Five এবং Morning Section এর শিক্ষার্থীদের তথ্য পাওয়ার কুয়েরী কোনটি?",
+              "imageUrl": "",
+              "options": [
+                "ক) Select * From Student Where Class = 5 OR Section = 'morning';",
+                "খ) Select * From Student Where Class = 5 AND Section = 'morning';",
+                "গ) Select * From Student Where Class = '5' OR Section = morning;",
+                "ঘ) Select * From Student Where Class = '5' AND Section = morning;"
+              ],
+              "answer": "খ) Select * From Student Where Class = 5 AND Section = 'morning';",
+              "level": "medium",
+              "chapterId": "6"
+            },
+            {
+              "id": 8,
+              "question": "উদ্দীপকটি পড়ো এবং ৮ নং প্রশ্নের উত্তর দাও :\nএই ধরনের নেটওয়ার্কে মোট তারের সংখ্যা হবে-",
+              "imageUrl": "https://github.com/shibbir001/myImageofproject/blob/main/board_question/2026/AllB26Chap2.JPG?raw=true",
+              "options": [
+                "ক) n",
+                "খ) n(n-1)/2",
+                "গ) (n-1)",
+                "ঘ) (n-1)/2"
+              ],
+              "answer": "খ) n(n-1)/2",
+              "level": "easy",
+              "chapterId": "2"
+            },
+            {
+              "id": 9,
+              "question": "উদ্দীপকটি পড়ো এবং ৯ নং প্রশ্নের উত্তর দাও :\nউল্লিখিত টপোলজির সুবিধাগুলো-\ni. শক্তিশালী কাঠামো\nii. নেটওয়ার্ক ইনস্টলেশন ও কনফিগারেশন সহজ\niii. একটি লিংক নষ্ট হলেও ডেটা আদান-প্রদান সম্ভব\nনিচের কোনটি সঠিক?",
+              "imageUrl": "https://github.com/shibbir001/myImageofproject/blob/main/board_question/2026/AllB26Chap2.JPG?raw=true",
+              "options": [
+                "ক) i ও ii",
+                "খ) i ও iii",
+                "গ) ii ও iii",
+                "ঘ) i, ii ও iii"
+              ],
+              "answer": "খ) i ও iii",
+              "level": "medium",
+              "chapterId": "2"
+            },
+            {
+              "id": 10,
+              "question": "(100)₁₀ গণনা করার জন্য কতটি বাইনারি ডিজিট প্রয়োজন?",
+              "imageUrl": "",
+              "options": [
+                "ক) 3",
+                "খ) 7",
+                "গ) 12",
+                "ঘ) 16"
+              ],
+              "answer": "খ) 7",
+              "level": "medium",
+              "chapterId": "3.1"
+            },
+            {
+              "id": 11,
+              "question": "(100)₂ এবং (AA)₁₆ এর যোগফল কত?",
+              "imageUrl": "",
+              "options": [
+                "ক) AE",
+                "খ) 1B",
+                "গ) AF",
+                "ঘ) 1AA"
+              ],
+              "answer": "ক) AE",
+              "level": "medium",
+              "chapterId": "3.1"
+            },
+            {
+              "id": 12,
+              "question": "উদ্দীপকটি এর সরলীকৃত মান হলো-",
+              "imageUrl": "https://github.com/shibbir001/myImageofproject/blob/main/board_question/2026/AllB26Chap32f.JPG?raw=true",
+              "options": [
+                "ক) 0",
+                "খ) 1",
+                "গ) A",
+                "ঘ) A̅"
+              ],
+              "answer": "খ) 1",
+              "level": "medium",
+              "chapterId": "3.2"
+            },
+            {
+              "id": 13,
+              "question": " উদ্দীপকটি পড়ো এবং ১৩ নং প্রশ্নের উত্তর দাও :\nউদ্দীপকের লজিক গেইটে আউটপুটে 1 পেতে হলে ইনপুট দিতে হবে-\ni. A = 0, B = 0, C = 0\nii. A = 0, B = 1, C = 1\niii. A = 1, B = 0, C = 1\nনিচের কোনটি সঠিক?",
+              "imageUrl": "https://github.com/shibbir001/myImageofproject/blob/main/board_question/2026/AllB26Chap32.JPG?raw=true",
+              "options": [
+                "ক) i ও ii",
+                "খ) i ও iii",
+                "গ) ii ও iii",
+                "ঘ) i, ii ও iii"
+              ],
+              "answer": "গ) ii ও iii",
+              "level": "hard",
+              "chapterId": "3.2"
+            },
+            {
+              "id": 14,
+              "question": "নিচের উদ্দীপকটি পড়ো এবং ১৪ নং প্রশ্নের উত্তর দাও :\nউপরের লজিক চিত্রটির জন্য সরলীকৃত মান নিচের কোনটি?",
+              "imageUrl": "https://github.com/shibbir001/myImageofproject/blob/main/board_question/2026/AllB26Chap6.JPG?raw=true",
+              "options": [
+                "ক) চিত্র-ক",
+                "খ) চিত্র-খ",
+                "গ) চিত্র-গ",
+                "ঘ) চিত্র-ঘ"
+              ],
+              "answer": "খ) চিত্র-খ",
+              "level": "hard",
+              "chapterId": "3.2"
+            },
+            {
+              "id": 15,
+              "question": "HTML ফাইল এডিট করার জন্য টেক্সট এডিটর কোনটি?\ni. নোটপ্যাড\nii. নোটপ্যাড ++\niii. সাবলাইম টেক্সট\nনিচের কোনটি সঠিক?",
+              "imageUrl": "",
+              "options": [
+                "ক) i ও ii",
+                "খ) i ও iii",
+                "গ) ii ও iii",
+                "ঘ) i, ii ও iii"
+              ],
+              "answer": "ঘ) i, ii ও iii",
+              "level": "easy",
+              "chapterId": "4"
+            },
+            {
+              "id": 16,
+              "question": "নিচের উদ্দীপকটি পড়ো এবং ১৬  নং প্রশ্নের উত্তর দাও, Result টেবিলে 'ID' ফিল্ডটি কোন ধরনের?",
+              "imageUrl": "https://github.com/shibbir001/myImageofproject/blob/main/board_question/2026/AllB26Chap6.JPG?raw=true",
+              "options": [
+                "ক) প্রাইমারি কি",
+                "খ) ফরেন কি",
+                "গ) কম্পোজিট কি",
+                "ঘ) ক্যান্ডিডেট কি"
+              ],
+              "answer": "খ) ফরেন কি",
+              "level": "medium",
+              "chapterId": "6"
+            },
+            {
+              "id": 17,
+              "question": "উদ্দীপকটি পড়ো এবং ১৭ নং প্রশ্নের উত্তর দাও, উদ্দীপকের টেবিল দুটির মধ্যে বিদ্যমান রিলেশনশিপের ধরন কোনটি?",
+              "imageUrl": "https://github.com/shibbir001/myImageofproject/blob/main/board_question/2026/AllB26Chap6.JPG?raw=true",
+              "options": [
+                "ক) One to one",
+                "খ) One to many",
+                "গ) Many to one",
+                "ঘ) Many to many"
+              ],
+              "answer": "ক) One to one",
+              "level": "medium",
+              "chapterId": "6"
+            },
+            {
+              "id": 18,
+              "question": "ন্যানোটেকনোলজির কোন পদ্ধতিতে ক্ষুদ্র পরমাণু থেকে বড়ো কাঠামো তৈরি করা হয়?",
+              "imageUrl": "",
+              "options": [
+                "ক) টপ-ডাউন",
+                "খ) টপ-আপ",
+                "গ) বটম-ডাউন",
+                "ঘ) বটম-আপ"
+              ],
+              "answer": "ঘ) বটম-আপ",
+              "level": "easy",
+              "chapterId": "1"
+            },
+            {
+              "id": 19,
+              "question": "নিচের উদ্দীপকটি পড়ো এবং ১৯ নং প্রশ্নের উত্তর দাও :\nএকটি অফিসে ১০টি কম্পিউটার এমন একটি কেন্দ্রীয় ডিভাইসের মাধ্যমে সংযুক্ত যা নেটওয়ার্কে ডেটা পাঠালে সব কম্পিউটারে যায়। এ কারণে কেন্দ্রীয় ডিভাইসটি পরিবর্তন করা হলো।\nউদ্দীপকের নেটওয়ার্কটি কোন টপোলজি ছিল?",
+              "imageUrl": "",
+              "options": [
+                "ক) বাস",
+                "খ) স্টার",
+                "গ) রিং",
+                "ঘ) মেশ"
+              ],
+              "answer": "খ) স্টার",
+              "level": "easy",
+              "chapterId": "2"
+            },
+            {
+              "id": 20,
+              "question": "নিচের উদ্দীপকটি পড়ো এবং  ২০ নং প্রশ্নের উত্তর দাও :\nএকটি অফিসে ১০টি কম্পিউটার এমন একটি কেন্দ্রীয় ডিভাইসের মাধ্যমে সংযুক্ত যা নেটওয়ার্কে ডেটা পাঠালে সব কম্পিউটারে যায়। এ কারণে কেন্দ্রীয় ডিভাইসটি পরিবর্তন করা হলো।\nডিভাইস পরিবর্তনের ফলে নেটওয়ার্কটির কাঠামোতে কী প্রভাব পড়বে?\ni. লজিক্যাল টপোলজি বা ডেটা প্রবাহের উন্নতি হবে\nii. ফিজিক্যাল বা গাঠনিক টপোলজি বদলে যাবে\niii. নেটওয়ার্ক পারফরম্যান্স বৃদ্ধি পাবে\nনিচের কোনটি সঠিক?",
+              "imageUrl": "",
+              "options": [
+                "ক) i ও ii",
+                "খ) i ও iii",
+                "গ) ii ও iii",
+                "ঘ) i, ii ও iii"
+              ],
+              "answer": "খ) i ও iii",
+              "level": "hard",
+              "chapterId": "2"
+            },
+            {
+              "id": 21,
+              "question": "সি-ভাষায় উপাত্ত গ্রহণের কমান্ড কোনটি?",
+              "imageUrl": "",
+              "options": [
+                "ক) main ()",
+                "খ) printf()",
+                "গ) scanf()",
+                "ঘ) getch()"
+              ],
+              "answer": "গ) scanf()",
+              "level": "easy",
+              "chapterId": "5"
+            },
+            {
+              "id": 22,
+              "question": "নিচের উদ্দীপকটি পড়ো এবং ২২ নং প্রশ্নের উত্তর দাও :\nfor(C = 15; C <= 25; C = C + 2)\n{\nprint f(\"Apple\");\nif (C == 21)\nbreak;\n}\nApple লেখাটি কতবার প্রদর্শিত হবে?",
+              "imageUrl": "",
+              "options": [
+                "ক) ২",
+                "খ) ৩",
+                "গ) ৪",
+                "ঘ) ৫"
+              ],
+              "answer": "গ) ৪",
+              "level": "medium",
+              "chapterId": "5"
+            },
+            {
+              "id": 23,
+              "question": "নিচের উদ্দীপকটি পড়ো এবং ২৩ নং প্রশ্নের উত্তর দাও :\nfor(C = 15; C <= 25; C = C + 2)\n{\nprint f(\"Apple\");\nif (C == 21)\nbreak;\n}\nif শর্তটি বাদ দিলে Apple লেখাটি কতবার প্রদর্শিত হবে?",
+              "imageUrl": "",
+              "options": [
+                "ক) ৬",
+                "খ) ৫",
+                "গ) ৪",
+                "ঘ) ৭"
+              ],
+              "answer": "ক) ৬",
+              "level": "medium",
+              "chapterId": "5"
+            },
+            {
+              "id": 24,
+              "question": "একটি প্রোগ্রামে int a [5] = {10, 20, 30, 40, 50}; থাকলে-\ni. a[0] এর মান 10\nii. a[2] এর মান 30\niii. a[5] এর মান 50\nনিচের কোনটি সঠিক?",
+              "imageUrl": "",
+              "options": [
+                "ক) i ও ii",
+                "খ) i ও iii",
+                "গ) ii ও iii",
+                "ঘ) i, ii ও iii"
+              ],
+              "answer": "ক) i ও ii",
+              "level": "easy",
+              "chapterId": "5"
+            },
+            {
+              "id": 25,
+              "question": "সি-প্রোগ্রামের ক্ষেত্রে লজিক্যাল অপারেটর কোনটি?",
+              "imageUrl": "",
+              "options": [
+                "ক) <=",
+                "খ) &&",
+                "গ) !=",
+                "ঘ) =="
+              ],
+              "answer": "খ) &&",
+              "level": "easy",
+              "chapterId": "5"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "চট্টগ্রাম বোর্ড": [
         {
           "mcqs": [
